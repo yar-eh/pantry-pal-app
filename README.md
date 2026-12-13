@@ -87,7 +87,7 @@ dependencies:
   intl: ^0.19.0
   path_provider: ^2.1.5
   uuid: ^4.5.1
-```[cite: 50]
+```
 
 ## Setup & Running Locally
 
