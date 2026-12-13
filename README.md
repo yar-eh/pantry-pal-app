@@ -69,7 +69,7 @@ lib/
                 ├── food_photo_thumbnail.dart
                 ├── pantry_empty_state.dart
                 └── summary_metrics_grid.dart
-```[cite: 46, 50]
+```
 
 ## Dependencies
 
